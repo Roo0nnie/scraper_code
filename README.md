@@ -1,0 +1,2 @@
+** My personal Scrape Tool**
+This is my personal scraper code in Python. It's a simple script that uses Selenium and requests libraries to scrape data from a website. With or without authentication, this codes can be useful.
